@@ -1,4 +1,4 @@
-const STATIC_CACHE = 'adaa-kitchen-static-v1';
+const STATIC_CACHE = 'adaa-kitchen-static-v2';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './src/styles.css', './src/pwa.js'];
 
 self.addEventListener('install', event => {
